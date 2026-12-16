@@ -504,3 +504,11 @@ ul.no-bullets {
 .social a:hover {
   color: #000;
 }
+
+.nav-site a {
+  color: #777;
+}
+
+.nav-site a:hover, .nav-site a:focus, .nav-site a.active {
+  color: #000;
+}
